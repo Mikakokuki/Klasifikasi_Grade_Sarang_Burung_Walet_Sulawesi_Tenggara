@@ -2,6 +2,10 @@
 
 Klasifikasi Grade Sarang Burung Walet Sulawesi Tenggara Menggunakan Gaussian Process dan AdaBoost dengan Forward Chaining dan Certainty Factor.
 
+**Demo online:** [Buka aplikasi di Streamlit](https://klasifikasigradesarangburungwaletsulawesitenggara.streamlit.app/)
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://klasifikasigradesarangburungwaletsulawesitenggara.streamlit.app/)
+
 Proyek UAS Kecerdasan Buatan (EEA63032). Sistem terdiri dari lima komponen yang bekerja bersama:
 
 | Komponen | Berkas |
@@ -13,6 +17,10 @@ Proyek UAS Kecerdasan Buatan (EEA63032). Sistem terdiri dari lima komponen yang 
 | 5. Aplikasi | `app.py` (Streamlit) |
 
 ## Cara menjalankan
+
+Cara tercepat: buka [demo online](https://klasifikasigradesarangburungwaletsulawesitenggara.streamlit.app/). Jika aplikasi sedang "tidur", klik tombol untuk membangunkannya dan tunggu beberapa saat.
+
+Untuk menjalankan di komputer sendiri:
 
 ```bash
 pip install -r requirements.txt
