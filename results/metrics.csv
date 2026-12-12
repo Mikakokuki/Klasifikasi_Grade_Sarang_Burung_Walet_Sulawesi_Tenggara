@@ -1,0 +1,5 @@
+model,data,n,akurasi,presisi_macro,recall_macro,f1_macro
+GaussianProcess,Validasi silang 5-fold (latih),300,0.96,0.96,0.96,0.96
+GaussianProcess,Uji asli Sultra,30,1.0,1.0,1.0,1.0
+AdaBoost,Validasi silang 5-fold (latih),300,0.9633,0.9633,0.9633,0.9633
+AdaBoost,Uji asli Sultra,30,1.0,1.0,1.0,1.0

@@ -1,0 +1,7 @@
+model,kelas,presisi,recall,f1,support
+GaussianProcess,Grade A,1.0,1.0,1.0,10.0
+GaussianProcess,Grade B,1.0,1.0,1.0,9.0
+GaussianProcess,Grade C,1.0,1.0,1.0,11.0
+AdaBoost,Grade A,1.0,1.0,1.0,10.0
+AdaBoost,Grade B,1.0,1.0,1.0,9.0
+AdaBoost,Grade C,1.0,1.0,1.0,11.0

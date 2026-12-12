@@ -1,0 +1,5 @@
+model,skenario,cv_f1_macro
+GaussianProcess,tanpa kolom warna,0.3872
+AdaBoost,tanpa kolom warna,0.4521
+GaussianProcess,semua fitur,0.9599
+AdaBoost,semua fitur,0.9632

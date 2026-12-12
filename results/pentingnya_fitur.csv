@@ -1,0 +1,11 @@
+model,fitur,penurunan_f1,std
+GaussianProcess,berat_gram,0.0027,0.0017
+GaussianProcess,warna,0.6289,0.0243
+GaussianProcess,kebersihan_persen,0.0082,0.0056
+GaussianProcess,kadar_air_persen,0.0002,0.0007
+GaussianProcess,bentuk,0.007,0.0048
+AdaBoost,berat_gram,0.0,0.0
+AdaBoost,warna,0.636,0.0245
+AdaBoost,kebersihan_persen,0.0,0.0
+AdaBoost,kadar_air_persen,0.0,0.0
+AdaBoost,bentuk,0.0,0.0
