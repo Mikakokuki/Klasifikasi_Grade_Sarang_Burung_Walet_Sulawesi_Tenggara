@@ -64,7 +64,7 @@ def buat_aturan(p=None):
          "ket": "Grade A tetapi masih lembap -> tunda penjualan agar mutu tidak turun."},
         {"id": "R10", "if": [("bentuk", "==", 3), ("berat_gram", "<", p["berat_patahan"])],
          "then": ("rek_jual_sebagai_patahan", True), "cf": 0.70,
-         "ket": "Bentuk 3 dan sangat ringan -> kemungkinan patahan kecil."},
+         "ket": "Bentuk patahan dengan berat sangat ringan -> kemungkinan patahan kecil."},
     ]
 
 
