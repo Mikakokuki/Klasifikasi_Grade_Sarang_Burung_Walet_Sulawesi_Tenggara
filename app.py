@@ -34,16 +34,18 @@ with st.sidebar:
                                       DEFAULT_PARAMS["kadar_air_tinggi"], 0.05),
         "keyakinan_minimum": st.slider("Keyakinan model minimum", 0.3, 0.95,
                                        DEFAULT_PARAMS["keyakinan_minimum"], 0.05),
-        "berat_patahan": st.slider("Batas berat patahan, bentuk 3 (gram)", 2.0, 6.0,
+        "berat_patahan": st.slider("Batas berat patahan kecil (gram)", 2.0, 6.0,
                                    DEFAULT_PARAMS["berat_patahan"], 0.1),
     }
+NAMA_BENTUK = {1: "Mangkok Utuh", 2: "Sudut/Segitiga", 3: "Patahan Besar"}
+NAMA_WARNA = {1: "Putih Bersih", 2: "Putih Kekuningan", 3: "Kuning Kecoklatan"}
 
 # ---------------- input ----------------
 st.subheader("1. Masukkan data sarang")
 c1, c2, c3 = st.columns(3)
-bentuk = c1.selectbox("Bentuk (kode)", [1, 2, 3], help="Kode bentuk sesuai data latih.")
+bentuk = c1.selectbox("Bentuk", list(NAMA_BENTUK), format_func=NAMA_BENTUK.get)
 berat = c1.number_input("Berat (gram)", 1.0, 20.0, 8.0, 0.1)
-warna = c2.selectbox("Warna (kode)", [1, 2, 3], help="Kode warna sesuai data latih.")
+warna = c2.selectbox("Warna", list(NAMA_WARNA), format_func=NAMA_WARNA.get)
 bersih = c2.number_input("Kebersihan (%)", 0, 100, 80, 1)
 air = c3.number_input("Kadar air (%)", 0.0, 10.0, 2.5, 0.1)
 
